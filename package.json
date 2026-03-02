@@ -1,0 +1,21 @@
+{
+  "name": "04-stream",
+  "version": "1.0.0",
+  "description": "stream, events, etc.",
+  "type": "module",
+  "scripts": {
+    "start_process": "cross-env PORT=9000 node ./etc/process.js",
+    "start_process_dotenv": "node ./etc/process.js",
+    "start_process_hello": "cross-env node ./events/event.js",
+    "run_employees": "node ./streams/employees.js",
+    "run_hw_train": "node ./streams/hw_train.js"
+  },
+  "keywords": [],
+  "author": "Dmitrii",
+  "license": "ISC",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.3.1"
+  }
+}
